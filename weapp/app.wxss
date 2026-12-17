@@ -1,0 +1,5 @@
+page {
+  background: #fdeef3;
+  color: #8a3a56;
+  font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
+}

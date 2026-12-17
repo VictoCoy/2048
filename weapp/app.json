@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/game/game"
+  ],
+  "window": {
+    "navigationBarTitleText": "2048 粉色版",
+    "navigationBarBackgroundColor": "#f48fb1",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#fdeef3",
+    "backgroundTextStyle": "dark"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
